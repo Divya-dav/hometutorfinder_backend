@@ -1,0 +1,9 @@
+node_modules
+npm
+npm.cmd
+npm.exe
+npx
+npx.cmd
+npx.exe
+package-lock.json
+.env

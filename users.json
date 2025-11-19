@@ -1,0 +1,56 @@
+[
+  {
+    "name": "B.Divya Mallika",
+    "email": "divyabodduluri846@gmailcom",
+    "password": "Divya@407",
+    "role": "ceo"
+  },
+  {
+    "name": "S.Meghana",
+    "email": "2300030656@kluniversity.in",
+    "password": "Meghana@407",
+    "role": "tutor"
+  },
+  {
+    "name": "Narasimha Sai",
+    "email": "cartoonsforever9999@gmail.com",
+    "password": "123456789",
+    "role": "student"
+  },
+  {
+    "name": "Narasimha",
+    "email": "abc123@gmail.com",
+    "password": "12345678",
+    "role": "ceo"
+  },
+  {
+    "name": "B.Karthik Nag",
+    "email": "karthik@gmail.com",
+    "password": "12345678",
+    "role": "student"
+  },
+  {
+    "name": "B.Aasritha",
+    "email": "aasritha@gmail.com",
+    "password": "12345678",
+    "role": "tutor"
+  },
+  {
+    "name": "Pavan",
+    "email": "pavan123@gmail.com",
+    "password": "12345678",
+    "role": "tutor"
+  },
+  {
+    "name": "karthikeya",
+    "email": "karthik123@gmail.com",
+    "password": "12345678",
+    "role": "student"
+  },
+  {
+    "name": "Swathi",
+    "email": "swathi123@gmail.com",
+    "password": "Swathi@407",
+    "role": "student"
+  }
+]
